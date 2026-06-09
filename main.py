@@ -1,4 +1,3 @@
-cat > main.py << 'PYEOF'
 import os, asyncio, random, logging
 from datetime import datetime, timedelta, date
 from zoneinfo import ZoneInfo
@@ -171,4 +170,4 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
-PYEOF
+
